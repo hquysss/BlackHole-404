@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #03040a; color: white; --font-be-vietnam: "Be Vietnam Pro", Arial, sans-serif; font-family: var(--font-be-vietnam); }
+button { font: inherit; cursor: pointer; }
+a { color: inherit; }
+main { display: grid; min-height: 100svh; place-content: center; text-align: center; }
