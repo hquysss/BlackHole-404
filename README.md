@@ -24,3 +24,7 @@ Mở [trang demo](http://localhost:3000/404-demo). Đường dẫn này cố ý 
 ## Âm thanh
 
 Mã điều khiển âm thanh được giữ lại. Khi khởi động hoặc build, ứng dụng kiểm tra đường dẫn gốc `public/not-found/interstellar-theme.mp3`. Bản thu không nằm trong gói mã nguồn. Để dùng tệp âm thanh bạn có quyền phân phối, đặt tệp vào `public/not-found/` và khai báo đường dẫn trong `.env.local`, ví dụ `NEXT_PUBLIC_AUDIO_SRC=/not-found/ambient.mp3`. Khởi động lại hoặc build lại sau khi đổi cấu hình. Khi chưa có nguồn âm thanh, nút phát sẽ ẩn.
+
+## Giấy phép
+
+Mã nguồn được phát hành theo [giấy phép MIT](LICENSE).
