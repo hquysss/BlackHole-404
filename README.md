@@ -2,6 +2,11 @@
 
 Trang báo lỗi 404 tương tác với Next.js App Router, React, TypeScript và Three.js. Hiệu ứng hố đen có bản hiển thị tĩnh khi WebGL không khả dụng. Giao diện dùng tiếng Việt hoặc tiếng Anh theo ngôn ngữ trình duyệt.
 
+<p align="center">
+  <a href="docs/desktop.png"><img src="docs/desktop.png" width="75%" alt="Trang 404 trên máy tính với hố đen và các hạt sáng quay quanh chân trời sự kiện"></a>
+  <a href="docs/mobile.png"><img src="docs/mobile.png" width="21.66%" alt="Trang 404 trên màn hình điện thoại dọc"></a>
+</p>
+
 ## Chạy thử
 
 Dùng Node.js 24 và pnpm 11.
